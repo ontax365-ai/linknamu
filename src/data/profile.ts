@@ -16,31 +16,31 @@ export type Profile = {
 };
 
 export const profile: Profile = {
-  name: "홍길동",
-  bio: "한 줄 소개가 들어갈 자리입니다",
-  image: "/profile-dummy.svg",
+  name: "온택스세무회계",
+  bio: "서울숲 인근 온택스세무회계 김동현 세무사입니다.",
+  image: "/profile.png",
 };
 
 export const links: LinkItem[] = [
   {
     id: "github",
-    title: "GitHub",
-    description: "github.com/username",
-    url: "https://github.com/",
+    title: "깃허브",
+    description: "github.com/ontax365-ai",
+    url: "https://github.com/ontax365-ai",
     icon: "💻",
   },
   {
-    id: "linkedin",
-    title: "LinkedIn",
-    description: "linkedin.com/in/username",
-    url: "https://www.linkedin.com/",
-    icon: "💼",
+    id: "blog",
+    title: "블로그",
+    description: "blog.naver.com/ontax365",
+    url: "https://blog.naver.com/ontax365",
+    icon: "📝",
   },
   {
-    id: "blog",
-    title: "Blog",
-    description: "blog.example.com",
-    url: "https://example.com/",
-    icon: "✍️",
+    id: "email",
+    title: "이메일",
+    description: "ontax365@gmail.com",
+    url: "mailto:ontax365@gmail.com",
+    icon: "✉️",
   },
 ];

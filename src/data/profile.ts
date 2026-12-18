@@ -43,4 +43,11 @@ export const links: LinkItem[] = [
     url: "mailto:ontax365@gmail.com",
     icon: "✉️",
   },
+  {
+    id: "naver-map",
+    title: "네이버지도",
+    description: "naver.me/xQJWdoYk",
+    url: "https://naver.me/xQJWdoYk",
+    icon: "📍",
+  },
 ];

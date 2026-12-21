@@ -1,9 +1,17 @@
 import type { LinkItem } from "@/data/profile";
 
-export default function LinkCard({ link }: { link: LinkItem }) {
+type LinkCardProps = {
+  link: LinkItem;
+  /** 이 링크의 누적 클릭 수 */
+  clicks: number;
+  onClick?: () => void;
+};
+
+export default function LinkCard({ link, clicks, onClick }: LinkCardProps) {
   return (
     <a
       href={link.url}
+      onClick={onClick}
       target="_blank"
       rel="noopener noreferrer"
       data-link-id={link.id}
@@ -24,6 +32,12 @@ export default function LinkCard({ link }: { link: LinkItem }) {
             {link.description}
           </span>
         )}
+      </span>
+      <span
+        aria-label={`클릭 ${clicks}회`}
+        className="shrink-0 text-xs tabular-nums text-[#a08c7d] dark:text-[#9a8577]"
+      >
+        {clicks.toLocaleString("ko-KR")}회
       </span>
       <span
         aria-hidden="true"
